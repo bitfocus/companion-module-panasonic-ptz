@@ -1,6 +1,6 @@
 {
 	"name": "panasonic-ptz",
-	"version": "2.6.1",
+	"version": "2.6.2",
 	"main": "src/index.js",
 	"type": "module",
 	"scripts": {
